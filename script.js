@@ -7,8 +7,8 @@ try {
     if (Array.isArray(storedData)) {
         taskList = storedData.map(item =>
             typeof item === 'string'
-                ? { text: item, done: false }  // Convert old string items
-                : item                         // Keep valid task objects
+                ? { text: item, done: false }
+                : item
         );
     }
 } catch {
